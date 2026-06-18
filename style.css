@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    width: 100%;
+    background-color: #D5FF3F;
+}
+nav{
+    width: 100%;
+    padding: 28px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+nav h2{
+    font-size: 24px;
+        font-family: 'clash display', sans-serif;
+    font-weight: 500;
+}
+nav a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-family: 'clash display', sans-serif;
+    font-weight: 400;
+    font-stretch: 100%;
+}
+section{
+    padding: 28px 100px;    
+}
+.hero1{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.hero1 h1{
+    font-size:186px;
+    text-transform: uppercase;
+    font-family: 'clash display', sans-serif;
+    line-height: 180px;
+}
+.hero1 .video{
+    height: 90px;
+    width: 700px;
+    background-color: black;
+    border-radius: 50px;
+    margin: 40px;
+    padding: 6px;
+background-image: url(https://das-grune.barvian.me/_app/immutable/assets/vid.2acd8352.avif);    
+background-size: cover;
+    background-position: center;
+    border: 5px solid #BCE138;
+    transition: all .3s ease-in-out;
+}
+.video:hover{
+    padding: 6px 25px;
+    cursor: not-allowed;
+}
+.video .play{
+    height: 100%;
+    width: 70px;
+    border-radius: 90px;
+    background-color: black;
+    border: 2px solid rgb(39, 39, 39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.play i{
+    color: #D5FF3F;
+    font-size: 38px;
+}
+.hero2{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.hero2 h1{
+    font-size:186px;
+    text-transform: uppercase;
+    line-height: 150px;
+        font-family: 'clash display', sans-serif;
+
+}
+.hero2 p{
+    margin-top: 35px;
+    margin-left: 30px;
+    margin-bottom: 60px;
+    font-family: 'clash display', sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  width: 550px;
+}
+ .img{
+    height: 700px;
+    width: 90%;
+    margin-left: 5%;
+    border-top-right-radius: 100px;
+    border-top-left-radius: 100px;
+    margin-top: 20px;
+    background-image: url(https://das-grune.barvian.me/_app/immutable/assets/ballerina.302bf24f.avif);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.img .arrow{
+    height: 230px;
+    width: 230px;
+    border-radius: 50%;
+    background-color: black;
+    border: 7px solid rgb(39, 39, 39);
+    position: absolute;
+    right: 40px;
+    top: -60px;
+    color: #D5FF3F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 150px;
+    transition: all .3s ease-in-out;
+}
+.arrow:hover{
+background-color: #D5FF3F;
+color: black;
+border: 7px solid black;
+}
+.hero3{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 10px;
+}
+.box{
+    border: 1.5px solid black;
+    padding: 10px 20px;
+    font-family: 'clash display', sans-serif;
+    border-radius: 20px;
+    font-size: 20px;
+    margin: 10px;
+    font-weight: 400;
+}
+.line{
+    width: 600px;
+    height: 1.5px;
+    background-color: #BCE138;
+    margin: 10px;
+
+}
+
